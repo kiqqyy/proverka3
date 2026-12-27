@@ -1933,6 +1933,21 @@ body {
         z-index: 15;
     }
 
+    .nav__list {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 26px;
+        width: 100%;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav__list li {
+        width: 100%;
+    }
+
     .nav--open {
         display: flex;
     }
