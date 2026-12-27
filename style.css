@@ -1943,6 +1943,21 @@ body {
         border-bottom: 1px solid #e5e2df;
     }
 
+    .nav__list {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 26px;
+        width: 100%;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav__list li {
+        width: 100%;
+    }
+    
     .hero {
         min-height: 520px;
         background-position: 70% center;
